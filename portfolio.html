@@ -1,0 +1,180 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: linear-gradient(
+                to bottom,
+                rgb(222, 176, 183),
+                pink,
+                rgb(216, 160, 216),
+                rgb(232, 181, 232),
+                rgb(211, 103, 157)
+            );
+
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-repeat: no-repeat;
+            background-size: cover;
+            font-family: 'Gill Sans', Calibri, sans-serif;
+        }
+
+        /* Navigation bar */
+        nav {
+            background-color: #e349b0ab;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: fit-content;
+            margin-left: auto;
+            margin-top: 30px;
+            margin-right: 40px;
+            padding: 5px 15px;
+            border: 2px solid rgb(17, 2, 31);
+            border-radius: 15px;
+        }
+
+        nav a {
+            color: rgb(23, 22, 20);
+            text-decoration: none;
+            font-size: 20px;
+            padding: 15px 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: antiquewhite;
+            background-color: rgb(157, 14, 159);
+            text-decoration: underline;
+            border-radius: 10px;
+        }
+
+        
+        #content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            padding: 20px 40px;
+            margin-top: 50px;
+        }
+
+        #content img {
+            height: 260px;
+            width: 300px;
+            object-fit: cover;
+            border: 3px solid rgb(17, 2, 31);
+            border-radius: 15px;
+        }
+
+        
+        .intro {
+            flex: 1;
+        }
+
+        h1 {
+            color: rgb(27, 5, 48);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-align: left;
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            color: #200116;
+            font-size: 22px;
+            line-height: 1.6;
+        }
+
+        
+        @media (max-width: 650px) {
+            nav {
+                width: fit-content;
+                margin: 20px auto;
+                flex-wrap: wrap;
+            }
+
+            nav a {
+                font-size: 16px;
+                padding: 10px;
+            }
+
+            #content {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+
+            h1 {
+                text-align: center;
+                font-size: 30px;
+            }
+
+            .intro p {
+                font-size: 18px;
+            }
+        }
+        button{
+            color:rgb(61, 2, 43);
+            background-color: antiquewhite;
+            margin-left: 840px;
+            height: 50px;
+            border:2px solid black;
+            border-radius: 10px;
+            font-size: 20px;
+            font-family: cursive;
+        }
+        h1:hover{
+font-family: cursive;
+color:rgb(94, 8, 175);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Skills</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div id="content">
+
+        <img src="./linkendn.jpeg" alt="Portfolio Image">
+
+        <div class="intro">
+            <h1>My Personal Portfolio</h1>
+
+            <p style="font-size: 40px;">
+                Hello! I'm a B.Tech AIML student passionate about
+                web development.
+            </p>
+
+            <p style="color:rgb(66, 8, 59); font-size: 40px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+             <b>   I enjoy learning <i style="color: rgb(115, 19, 10); ">new technologies </i><br>and creating
+                beautiful websites.</b>
+            </p>
+
+            <p style="color:rgb(81, 4, 67)">Currently working on improving my skills in web development.</p>
+        </div>
+
+    </div>
+    <button>
+        Explore My work
+    </button>
+
+</body>
+</html>
